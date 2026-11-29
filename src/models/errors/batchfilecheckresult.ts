@@ -158,7 +158,8 @@ export const BatchFileCheckResult$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      const remapped = remap$(v, {
+      const { request$, response$, body$, ...data } = v;
+      const remapped = remap$(data, {
         "error_message": "errorMessage",
         "reference_id_column": "referenceIdColumn",
         "request_variable_columns": "requestVariableColumns",
@@ -170,9 +171,9 @@ export const BatchFileCheckResult$inboundSchema: z.ZodType<
       });
 
       return new BatchFileCheckResult(remapped, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );
