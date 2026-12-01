@@ -1,9 +1,9 @@
-speakeasyVersion: 1.813.0
+speakeasyVersion: 1.813.1
 sources:
     SyllableSDK-OAS:
         sourceNamespace: syllable-sdk-oas
-        sourceRevisionDigest: sha256:a073dc1b07554bd41f7f936de39706cf527907eadc4ceb91a190a531810cc32a
-        sourceBlobDigest: sha256:bd52759413a6858c962126ae67b652bfd57cf4ee99ad2395d60ea14004807dae
+        sourceRevisionDigest: sha256:9bde50546bfddb72fce86abaaf2e7140b8c8696a81328cd72870ecb031662f93
+        sourceBlobDigest: sha256:100daedfc3570a7668db315b0fed919ce83dcfec4075d5826f3a1ef76361c34d
         tags:
             - latest
             - 0.0.3
@@ -11,10 +11,10 @@ targets:
     syllable-sdk:
         source: SyllableSDK-OAS
         sourceNamespace: syllable-sdk-oas
-        sourceRevisionDigest: sha256:a073dc1b07554bd41f7f936de39706cf527907eadc4ceb91a190a531810cc32a
-        sourceBlobDigest: sha256:bd52759413a6858c962126ae67b652bfd57cf4ee99ad2395d60ea14004807dae
+        sourceRevisionDigest: sha256:9bde50546bfddb72fce86abaaf2e7140b8c8696a81328cd72870ecb031662f93
+        sourceBlobDigest: sha256:100daedfc3570a7668db315b0fed919ce83dcfec4075d5826f3a1ef76361c34d
         codeSamplesNamespace: code-samples-typescript-sdk-syllable-sdk-oas
-        codeSamplesRevisionDigest: sha256:62411f2b1db50d82722d7e446bbcfeaba6936a31f2444f66565fa58467eedd5d
+        codeSamplesRevisionDigest: sha256:4d3d8c9de63405f84e9470d1578870ccce687542c5fb752fcde37368324f7d9f
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
