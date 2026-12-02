@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:15a35439d1988c7dae0e4184a00bb08402d673a1e7c89b8254739441d3314ec6
         sourceBlobDigest: sha256:315bb54a549ae4958a99afc42adba126f62664aca8fed83615cf5f948f71cba7
         codeSamplesNamespace: code-samples-typescript-sdk-syllable-sdk-oas
-        codeSamplesRevisionDigest: sha256:370ec28c10eec85e69a2b692a4fc99a5e4913c0cc08c8b5402fe4f3bcb710b7a
+        codeSamplesRevisionDigest: sha256:f77a94e65b69273a6fa708aea5fc23588d247a97e6dceb6323e5c68f65c688af
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
