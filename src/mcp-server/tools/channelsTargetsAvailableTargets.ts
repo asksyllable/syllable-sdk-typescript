@@ -15,7 +15,9 @@ export const tool$channelsTargetsAvailableTargets: ToolDefinition<typeof args> =
     name: "channels-targets-available-targets",
     description: `Available Targets List
 
-List the available phone numbers`,
+List available phone numbers. With target_mode, other modes remain independently assignable.
+
+Omitting target_mode preserves the original behavior of excluding every assigned number.`,
     args,
     tool: async (client, args, ctx) => {
       const [result, apiCall] = await channelsTargetsAvailableTargets(

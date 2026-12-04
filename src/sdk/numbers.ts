@@ -4,6 +4,8 @@
 
 import { channelsTwilioNumbersAdd } from "../funcs/channelsTwilioNumbersAdd.js";
 import { channelsTwilioNumbersChannelsTwilioNumbersA2pComplianceCheck } from "../funcs/channelsTwilioNumbersChannelsTwilioNumbersA2pComplianceCheck.js";
+import { channelsTwilioNumbersChannelsTwilioSmsSetup } from "../funcs/channelsTwilioNumbersChannelsTwilioSmsSetup.js";
+import { channelsTwilioNumbersChannelsTwilioSmsSetupOptions } from "../funcs/channelsTwilioNumbersChannelsTwilioSmsSetupOptions.js";
 import { channelsTwilioNumbersList } from "../funcs/channelsTwilioNumbersList.js";
 import { channelsTwilioNumbersUpdate } from "../funcs/channelsTwilioNumbersUpdate.js";
 import { ClientSDK, RequestOptions } from "../lib/sdks.js";
@@ -76,6 +78,34 @@ export class Numbers extends ClientSDK {
     options?: RequestOptions,
   ): Promise<components.TwilioListNumbersResponse> {
     return unwrapAsync(channelsTwilioNumbersList(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Sms Setup Options
+   */
+  async channelsTwilioSmsSetupOptions(
+    request: operations.ChannelsTwilioSmsSetupOptionsRequest,
+    options?: RequestOptions,
+  ): Promise<components.SmsSetupOptions> {
+    return unwrapAsync(channelsTwilioNumbersChannelsTwilioSmsSetupOptions(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Sms Setup
+   */
+  async channelsTwilioSmsSetup(
+    request: operations.ChannelsTwilioSmsSetupRequest,
+    options?: RequestOptions,
+  ): Promise<components.SmsSetupResponse> {
+    return unwrapAsync(channelsTwilioNumbersChannelsTwilioSmsSetup(
       this,
       request,
       options,

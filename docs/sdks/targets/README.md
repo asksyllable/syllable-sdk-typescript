@@ -14,7 +14,9 @@ Operations related to channel target configuration. A channel target           l
 
 ## availableTargets
 
-List the available phone numbers
+List available phone numbers. With target_mode, other modes remain independently assignable.
+
+Omitting target_mode preserves the original behavior of excluding every assigned number.
 
 ### Example Usage
 

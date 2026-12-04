@@ -9,10 +9,10 @@ import { AgentVoice } from "syllable-sdk/models/components";
 
 let value: AgentVoice = {
   provider: "Google",
-  displayName: "Orus (Gujarati)",
-  varName: "elevenlabs:Elara-Crisp_Pro_Narrator",
+  displayName: "Orus (French)",
+  varName: "elevenlabs:Kaelen-Amateur_Warrior",
   gender: "female",
-  model: "Studio",
+  model: "Standard",
   supportedLanguages: [
     {
       name: "English",

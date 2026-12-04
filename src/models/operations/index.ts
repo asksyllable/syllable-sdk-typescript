@@ -19,6 +19,8 @@ export * from "./channelstwilionumbersa2pcompliancecheck.js";
 export * from "./channelstwilionumbersadd.js";
 export * from "./channelstwilionumberslist.js";
 export * from "./channelstwilionumbersupdate.js";
+export * from "./channelstwiliosmssetup.js";
+export * from "./channelstwiliosmssetupoptions.js";
 export * from "./channeltargetscreate.js";
 export * from "./channeltargetsdelete.js";
 export * from "./channeltargetsgetbyid.js";

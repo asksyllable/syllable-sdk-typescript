@@ -12,7 +12,7 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
  * An available organization-level channel target (i.e., one for which a channel target has not
  *
  * @remarks
- * been created in the current suborg).
+ * been created in the current suborg for the requested mode).
  */
 export type AvailableTarget = {
   /**

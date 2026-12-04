@@ -850,6 +850,52 @@ actions:
             }
 
             run();
+  - target: $["paths"]["/api/v1/channels/twilio/{channel_id}/sms-setup"]["get"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { SyllableSDK } from "syllable-sdk";
+
+            const syllableSDK = new SyllableSDK({
+              apiKeyHeader: process.env["SYLLABLESDK_API_KEY_HEADER"] ?? "",
+            });
+
+            async function run() {
+              const result = await syllableSDK.channels.twilio.numbers.channelsTwilioSmsSetupOptions({
+                channelId: 709681,
+              });
+
+              console.log(result);
+            }
+
+            run();
+  - target: $["paths"]["/api/v1/channels/twilio/{channel_id}/sms-setup"]["post"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { SyllableSDK } from "syllable-sdk";
+
+            const syllableSDK = new SyllableSDK({
+              apiKeyHeader: process.env["SYLLABLESDK_API_KEY_HEADER"] ?? "",
+            });
+
+            async function run() {
+              const result = await syllableSDK.channels.twilio.numbers.channelsTwilioSmsSetup({
+                channelId: 553163,
+                smsSetupRequest: {
+                  source: "new",
+                  messagingServiceSid: "<id>",
+                },
+              });
+
+              console.log(result);
+            }
+
+            run();
   - target: $["paths"]["/api/v1/channels/{channel_id}"]["delete"]
     update:
       x-codeSamples:

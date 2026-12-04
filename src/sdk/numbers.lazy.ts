@@ -92,6 +92,51 @@ const channelsTwilioNumbersList =
       ),
     )) as typeof import("../funcs/channelsTwilioNumbersList.js").channelsTwilioNumbersList;
 
+let channelsTwilioNumbersChannelsTwilioSmsSetupOptions$module:
+  | Promise<
+    typeof import("../funcs/channelsTwilioNumbersChannelsTwilioSmsSetupOptions.js")
+  >
+  | undefined;
+const channelsTwilioNumbersChannelsTwilioSmsSetupOptions =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/channelsTwilioNumbersChannelsTwilioSmsSetupOptions.js").channelsTwilioNumbersChannelsTwilioSmsSetupOptions
+    >
+  ) =>
+    new APIPromise(
+      (channelsTwilioNumbersChannelsTwilioSmsSetupOptions$module ??= import(
+        "../funcs/channelsTwilioNumbersChannelsTwilioSmsSetupOptions.js"
+      ).catch((error: unknown) => {
+        channelsTwilioNumbersChannelsTwilioSmsSetupOptions$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.channelsTwilioNumbersChannelsTwilioSmsSetupOptions(...args)
+          .$inspect()
+      ),
+    )) as typeof import("../funcs/channelsTwilioNumbersChannelsTwilioSmsSetupOptions.js").channelsTwilioNumbersChannelsTwilioSmsSetupOptions;
+
+let channelsTwilioNumbersChannelsTwilioSmsSetup$module:
+  | Promise<
+    typeof import("../funcs/channelsTwilioNumbersChannelsTwilioSmsSetup.js")
+  >
+  | undefined;
+const channelsTwilioNumbersChannelsTwilioSmsSetup =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/channelsTwilioNumbersChannelsTwilioSmsSetup.js").channelsTwilioNumbersChannelsTwilioSmsSetup
+    >
+  ) =>
+    new APIPromise(
+      (channelsTwilioNumbersChannelsTwilioSmsSetup$module ??= import(
+        "../funcs/channelsTwilioNumbersChannelsTwilioSmsSetup.js"
+      ).catch((error: unknown) => {
+        channelsTwilioNumbersChannelsTwilioSmsSetup$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.channelsTwilioNumbersChannelsTwilioSmsSetup(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/channelsTwilioNumbersChannelsTwilioSmsSetup.js").channelsTwilioNumbersChannelsTwilioSmsSetup;
+
 export class Numbers extends ClientSDK {
   /**
    * Verify Twilio Us A2P Compliance
@@ -157,6 +202,34 @@ export class Numbers extends ClientSDK {
     options?: RequestOptions,
   ): Promise<components.TwilioListNumbersResponse> {
     return unwrapAsync(channelsTwilioNumbersList(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Sms Setup Options
+   */
+  async channelsTwilioSmsSetupOptions(
+    request: operations.ChannelsTwilioSmsSetupOptionsRequest,
+    options?: RequestOptions,
+  ): Promise<components.SmsSetupOptions> {
+    return unwrapAsync(channelsTwilioNumbersChannelsTwilioSmsSetupOptions(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Sms Setup
+   */
+  async channelsTwilioSmsSetup(
+    request: operations.ChannelsTwilioSmsSetupRequest,
+    options?: RequestOptions,
+  ): Promise<components.SmsSetupResponse> {
+    return unwrapAsync(channelsTwilioNumbersChannelsTwilioSmsSetup(
       this,
       request,
       options,

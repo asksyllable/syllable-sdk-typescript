@@ -39,6 +39,16 @@ export const AgentVoiceVarName = {
   ElevenlabsSarah: "elevenlabs:Sarah",
   ElevenlabsWill: "elevenlabs:Will",
   ElevenlabsWyattSeasonedMentor: "elevenlabs:Wyatt-Seasoned_Mentor",
+  ElevenlabsWyattSeasonedMentorModelElevenV4Turbo:
+    "elevenlabs:Wyatt-Seasoned_Mentor;model:eleven_v4_turbo",
+  ElevenlabsJarnathanConfidentAndVersatileModelElevenV4Turbo:
+    "elevenlabs:Jarnathan-Confident_and_Versatile;model:eleven_v4_turbo",
+  ElevenlabsJessicaPlayfulBrightWarmModelElevenV4Turbo:
+    "elevenlabs:Jessica-Playful__Bright__Warm;model:eleven_v4_turbo",
+  ElevenlabsFlintDeepRaspyAndWarmModelElevenV4Turbo:
+    "elevenlabs:Flint-Deep__Raspy__and_Warm;model:eleven_v4_turbo",
+  ElevenlabsLaurenFriendlyComfortingAndSoftModelElevenV4Turbo:
+    "elevenlabs:Lauren-Friendly__Comforting_and_Soft;model:eleven_v4_turbo",
   ElevenlabsFlorenceAtmosphericStoryteller:
     "elevenlabs:Florence-Atmospheric_Storyteller",
   ElevenlabsFinleyArticulateAnchor: "elevenlabs:Finley-Articulate_Anchor",

@@ -56,7 +56,7 @@ export class Sessions extends ClientSDK {
   async getById(
     request: operations.SessionGetByIdRequest,
     options?: RequestOptions,
-  ): Promise<components.Session> {
+  ): Promise<operations.SessionGetByIdResponse> {
     return unwrapAsync(sessionsGetById(
       this,
       request,

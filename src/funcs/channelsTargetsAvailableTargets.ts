@@ -31,7 +31,9 @@ import { Result } from "../types/fp.js";
  * Available Targets List
  *
  * @remarks
- * List the available phone numbers
+ * List available phone numbers. With target_mode, other modes remain independently assignable.
+ *
+ * Omitting target_mode preserves the original behavior of excluding every assigned number.
  */
 export function channelsTargetsAvailableTargets(
   client: SyllableSDKCore,
@@ -102,6 +104,7 @@ async function $do(
     "search_field_values": payload.search_field_values,
     "search_fields": payload.search_fields,
     "start_datetime": payload.start_datetime,
+    "target_mode": payload.target_mode,
   });
 
   const headers = new Headers(compactMap({

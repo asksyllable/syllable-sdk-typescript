@@ -10,7 +10,6 @@ import { compactMap } from "../lib/primitives.js";
 import { safeParse } from "../lib/schemas.js";
 import { encodePath, RequestOptions } from "../lib/sdks.js";
 import { extractSecurity, resolveGlobalSecurity } from "../lib/security.js";
-import * as components from "../models/components/index.js";
 import {
   ConnectionError,
   InvalidRequestError,
@@ -35,7 +34,7 @@ export function sessionsGetById(
   options?: RequestOptions,
 ): APIPromise<
   Result<
-    components.Session,
+    operations.SessionGetByIdResponse,
     | errors.HTTPValidationError
     | SyllableSDKError
     | ResponseValidationError
@@ -61,7 +60,7 @@ async function $do(
 ): Promise<
   [
     Result<
-      components.Session,
+      operations.SessionGetByIdResponse,
       | errors.HTTPValidationError
       | SyllableSDKError
       | ResponseValidationError
@@ -153,7 +152,7 @@ async function $do(
   };
 
   const [result] = await M.match<
-    components.Session,
+    operations.SessionGetByIdResponse,
     | errors.HTTPValidationError
     | SyllableSDKError
     | ResponseValidationError
@@ -164,9 +163,15 @@ async function $do(
     | UnexpectedClientError
     | SDKValidationError
   >(
-    M.json(200, components.Session$inboundSchema),
+    M.json(200, operations.SessionGetByIdResponse$inboundSchema, {
+      key: "Result",
+    }),
+    M.json(202, operations.SessionGetByIdResponse$inboundSchema, {
+      hdrs: true,
+      key: "Result",
+    }),
     M.jsonErr(422, errors.HTTPValidationError$inboundSchema),
-    M.fail("4XX"),
+    M.fail([404, "4XX"]),
     M.fail("5XX"),
   )(response, req, { extraFields: responseFields });
   if (!result.ok) {

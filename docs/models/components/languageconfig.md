@@ -11,7 +11,7 @@ import { LanguageConfig } from "syllable-sdk/models/components";
 let value: LanguageConfig = {
   languageCode: "bs-BA",
   voiceProvider: "Google",
-  voiceDisplayName: "Liam",
+  voiceDisplayName: "Lily",
   voiceSpeed: 1,
   voicePitch: 0,
   dtmfCode: 1,

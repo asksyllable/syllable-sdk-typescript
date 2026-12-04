@@ -43,6 +43,8 @@ import { tool$channelsTwilioCreate } from "./tools/channelsTwilioCreate.js";
 import { tool$channelsTwilioGetById } from "./tools/channelsTwilioGetById.js";
 import { tool$channelsTwilioNumbersAdd } from "./tools/channelsTwilioNumbersAdd.js";
 import { tool$channelsTwilioNumbersChannelsTwilioNumbersA2pComplianceCheck } from "./tools/channelsTwilioNumbersChannelsTwilioNumbersA2pComplianceCheck.js";
+import { tool$channelsTwilioNumbersChannelsTwilioSmsSetup } from "./tools/channelsTwilioNumbersChannelsTwilioSmsSetup.js";
+import { tool$channelsTwilioNumbersChannelsTwilioSmsSetupOptions } from "./tools/channelsTwilioNumbersChannelsTwilioSmsSetupOptions.js";
 import { tool$channelsTwilioNumbersList } from "./tools/channelsTwilioNumbersList.js";
 import { tool$channelsTwilioNumbersUpdate } from "./tools/channelsTwilioNumbersUpdate.js";
 import { tool$channelsTwilioUpdate } from "./tools/channelsTwilioUpdate.js";
@@ -226,7 +228,7 @@ export function createMCPServer(deps: {
 }) {
   const server = new McpServer({
     name: "SyllableSDK",
-    version: "1.0.78",
+    version: "1.0.79-rc.1",
   });
 
   const client = new SyllableSDKCore({
@@ -458,6 +460,8 @@ export function createMCPServer(deps: {
   tool(tool$channelsTwilioNumbersAdd);
   tool(tool$channelsTwilioNumbersUpdate);
   tool(tool$channelsTwilioNumbersList);
+  tool(tool$channelsTwilioNumbersChannelsTwilioSmsSetupOptions);
+  tool(tool$channelsTwilioNumbersChannelsTwilioSmsSetup);
 
   return server;
 }
