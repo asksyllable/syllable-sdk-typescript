@@ -17,7 +17,9 @@ export class Targets extends ClientSDK {
    * Available Targets List
    *
    * @remarks
-   * List the available phone numbers
+   * List available phone numbers. With target_mode, other modes remain independently assignable.
+   *
+   * Omitting target_mode preserves the original behavior of excluding every assigned number.
    */
   async availableTargets(
     request: operations.AvailableTargetsRequest,

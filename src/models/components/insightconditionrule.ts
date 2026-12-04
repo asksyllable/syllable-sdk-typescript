@@ -33,7 +33,7 @@ import {
   TranscriptConditionSource$outboundSchema,
 } from "./transcriptconditionsource.js";
 
-export type Source =
+export type InsightConditionRuleSource =
   | InsightConditionSource
   | SessionConditionSource
   | ToolConditionSource
@@ -67,27 +67,30 @@ export type InsightConditionRule = {
 };
 
 /** @internal */
-export const Source$inboundSchema: z.ZodType<Source, z.ZodTypeDef, unknown> =
-  /* @__PURE__ */ lazySchema$(() =>
-    z.union([
-      InsightConditionSource$inboundSchema,
-      SessionConditionSource$inboundSchema,
-      ToolConditionSource$inboundSchema,
-      TranscriptConditionSource$inboundSchema,
-    ])
-  );
+export const InsightConditionRuleSource$inboundSchema: z.ZodType<
+  InsightConditionRuleSource,
+  z.ZodTypeDef,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.union([
+    InsightConditionSource$inboundSchema,
+    SessionConditionSource$inboundSchema,
+    ToolConditionSource$inboundSchema,
+    TranscriptConditionSource$inboundSchema,
+  ])
+);
 /** @internal */
-export type Source$Outbound =
+export type InsightConditionRuleSource$Outbound =
   | InsightConditionSource$Outbound
   | SessionConditionSource$Outbound
   | ToolConditionSource$Outbound
   | TranscriptConditionSource$Outbound;
 
 /** @internal */
-export const Source$outboundSchema: z.ZodType<
-  Source$Outbound,
+export const InsightConditionRuleSource$outboundSchema: z.ZodType<
+  InsightConditionRuleSource$Outbound,
   z.ZodTypeDef,
-  Source
+  InsightConditionRuleSource
 > = /* @__PURE__ */ lazySchema$(() =>
   z.union([
     InsightConditionSource$outboundSchema,
@@ -97,16 +100,20 @@ export const Source$outboundSchema: z.ZodType<
   ])
 );
 
-export function sourceToJSON(source: Source): string {
-  return JSON.stringify(Source$outboundSchema.parse(source));
+export function insightConditionRuleSourceToJSON(
+  insightConditionRuleSource: InsightConditionRuleSource,
+): string {
+  return JSON.stringify(
+    InsightConditionRuleSource$outboundSchema.parse(insightConditionRuleSource),
+  );
 }
-export function sourceFromJSON(
+export function insightConditionRuleSourceFromJSON(
   jsonString: string,
-): SafeParseResult<Source, SDKValidationError> {
+): SafeParseResult<InsightConditionRuleSource, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) => Source$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'Source' from JSON`,
+    (x) => InsightConditionRuleSource$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'InsightConditionRuleSource' from JSON`,
   );
 }
 

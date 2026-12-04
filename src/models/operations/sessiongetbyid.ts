@@ -6,10 +6,20 @@ import * as z from "zod/v3";
 import { remap as remap$ } from "../../lib/primitives.js";
 import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
+import * as components from "../components/index.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
 export type SessionGetByIdRequest = {
   sessionId: string;
+};
+
+export type SessionGetByIdResponseResult =
+  | components.Session
+  | components.SessionNotYetAvailableResponse;
+
+export type SessionGetByIdResponse = {
+  headers: { [k: string]: Array<string> };
+  result: components.Session | components.SessionNotYetAvailableResponse;
 };
 
 /** @internal */
@@ -60,5 +70,116 @@ export function sessionGetByIdRequestFromJSON(
     jsonString,
     (x) => SessionGetByIdRequest$inboundSchema.parse(JSON.parse(x)),
     `Failed to parse 'SessionGetByIdRequest' from JSON`,
+  );
+}
+
+/** @internal */
+export const SessionGetByIdResponseResult$inboundSchema: z.ZodType<
+  SessionGetByIdResponseResult,
+  z.ZodTypeDef,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.union([
+    components.Session$inboundSchema,
+    components.SessionNotYetAvailableResponse$inboundSchema,
+  ])
+);
+/** @internal */
+export type SessionGetByIdResponseResult$Outbound =
+  | components.Session$Outbound
+  | components.SessionNotYetAvailableResponse$Outbound;
+
+/** @internal */
+export const SessionGetByIdResponseResult$outboundSchema: z.ZodType<
+  SessionGetByIdResponseResult$Outbound,
+  z.ZodTypeDef,
+  SessionGetByIdResponseResult
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.union([
+    components.Session$outboundSchema,
+    components.SessionNotYetAvailableResponse$outboundSchema,
+  ])
+);
+
+export function sessionGetByIdResponseResultToJSON(
+  sessionGetByIdResponseResult: SessionGetByIdResponseResult,
+): string {
+  return JSON.stringify(
+    SessionGetByIdResponseResult$outboundSchema.parse(
+      sessionGetByIdResponseResult,
+    ),
+  );
+}
+export function sessionGetByIdResponseResultFromJSON(
+  jsonString: string,
+): SafeParseResult<SessionGetByIdResponseResult, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => SessionGetByIdResponseResult$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'SessionGetByIdResponseResult' from JSON`,
+  );
+}
+
+/** @internal */
+export const SessionGetByIdResponse$inboundSchema: z.ZodType<
+  SessionGetByIdResponse,
+  z.ZodTypeDef,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    Headers: z.record(z.array(z.string())).default({}),
+    Result: z.union([
+      components.Session$inboundSchema,
+      components.SessionNotYetAvailableResponse$inboundSchema,
+    ]),
+  }).transform((v) => {
+    return remap$(v, {
+      "Headers": "headers",
+      "Result": "result",
+    });
+  })
+);
+/** @internal */
+export type SessionGetByIdResponse$Outbound = {
+  Headers: { [k: string]: Array<string> };
+  Result:
+    | components.Session$Outbound
+    | components.SessionNotYetAvailableResponse$Outbound;
+};
+
+/** @internal */
+export const SessionGetByIdResponse$outboundSchema: z.ZodType<
+  SessionGetByIdResponse$Outbound,
+  z.ZodTypeDef,
+  SessionGetByIdResponse
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    headers: z.record(z.array(z.string())),
+    result: z.union([
+      components.Session$outboundSchema,
+      components.SessionNotYetAvailableResponse$outboundSchema,
+    ]),
+  }).transform((v) => {
+    return remap$(v, {
+      headers: "Headers",
+      result: "Result",
+    });
+  })
+);
+
+export function sessionGetByIdResponseToJSON(
+  sessionGetByIdResponse: SessionGetByIdResponse,
+): string {
+  return JSON.stringify(
+    SessionGetByIdResponse$outboundSchema.parse(sessionGetByIdResponse),
+  );
+}
+export function sessionGetByIdResponseFromJSON(
+  jsonString: string,
+): SafeParseResult<SessionGetByIdResponse, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => SessionGetByIdResponse$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'SessionGetByIdResponse' from JSON`,
   );
 }

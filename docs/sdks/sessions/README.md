@@ -168,7 +168,7 @@ run();
 
 ### Response
 
-**Promise\<[components.Session](../../models/components/session.md)\>**
+**Promise\<[operations.SessionGetByIdResponse](../../models/operations/sessiongetbyidresponse.md)\>**
 
 ### Errors
 

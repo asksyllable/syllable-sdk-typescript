@@ -285,6 +285,12 @@ export const AgentVoiceDisplayName = {
   Perseus: "Perseus",
   Stella: "Stella",
   WyattSeasonedMentor: "Wyatt - Seasoned Mentor",
+  WyattSeasonedMentorV4: "Wyatt - Seasoned Mentor v4",
+  JarnathanConfidentAndVersatileV4: "Jarnathan - Confident and Versatile v4",
+  JessicaPlayfulBrightWarmV4: "Jessica - Playful, Bright, Warm v4",
+  FlintDeepRaspyAndWarmV4: "Flint - Deep, Raspy, and Warm v4",
+  LaurenFriendlyComfortingAndSoftV4:
+    "Lauren - Friendly, Comforting and Soft v4",
   FlorenceAtmosphericStoryteller: "Florence - Atmospheric Storyteller",
   FinleyArticulateAnchor: "Finley - Articulate Anchor",
   SawyerMidnightStoryteller: "Sawyer - Midnight Storyteller",

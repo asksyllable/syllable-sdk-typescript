@@ -1,40 +1,15 @@
 # Source
 
-
-## Supported Types
-
-### `components.InsightConditionSource`
+## Example Usage
 
 ```typescript
-const value: components.InsightConditionSource = {
-  kind: "insight",
-  stepId: "<id>",
-  key: "<key>",
-};
+import { Source } from "syllable-sdk/models/components";
+
+let value: Source = "existing";
 ```
 
-### `components.SessionConditionSource`
+## Values
 
 ```typescript
-const value: components.SessionConditionSource = {
-  kind: "session",
-};
+"existing" | "new"
 ```
-
-### `components.ToolConditionSource`
-
-```typescript
-const value: components.ToolConditionSource = {
-  kind: "tool",
-  toolName: "<value>",
-};
-```
-
-### `components.TranscriptConditionSource`
-
-```typescript
-const value: components.TranscriptConditionSource = {
-  kind: "transcript",
-};
-```
-

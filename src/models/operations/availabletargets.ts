@@ -46,6 +46,10 @@ export type AvailableTargetsRequest = {
    * The end datetime for filtering results
    */
   endDatetime?: string | null | undefined;
+  /**
+   * Exclude assignments in this mode only. Omit to exclude all assigned numbers.
+   */
+  targetMode?: components.TargetModes | null | undefined;
 };
 
 /** @internal */
@@ -69,6 +73,7 @@ export const AvailableTargetsRequest$inboundSchema: z.ZodType<
     ).optional(),
     start_datetime: z.nullable(z.string()).optional(),
     end_datetime: z.nullable(z.string()).optional(),
+    target_mode: z.nullable(components.TargetModes$inboundSchema).optional(),
   }).transform((v) => {
     return remap$(v, {
       "search_fields": "searchFields",
@@ -77,6 +82,7 @@ export const AvailableTargetsRequest$inboundSchema: z.ZodType<
       "order_by_direction": "orderByDirection",
       "start_datetime": "startDatetime",
       "end_datetime": "endDatetime",
+      "target_mode": "targetMode",
     });
   })
 );
@@ -91,6 +97,7 @@ export type AvailableTargetsRequest$Outbound = {
   fields?: Array<string> | null | undefined;
   start_datetime?: string | null | undefined;
   end_datetime?: string | null | undefined;
+  target_mode?: string | null | undefined;
 };
 
 /** @internal */
@@ -114,6 +121,7 @@ export const AvailableTargetsRequest$outboundSchema: z.ZodType<
     ).optional(),
     startDatetime: z.nullable(z.string()).optional(),
     endDatetime: z.nullable(z.string()).optional(),
+    targetMode: z.nullable(components.TargetModes$outboundSchema).optional(),
   }).transform((v) => {
     return remap$(v, {
       searchFields: "search_fields",
@@ -122,6 +130,7 @@ export const AvailableTargetsRequest$outboundSchema: z.ZodType<
       orderByDirection: "order_by_direction",
       startDatetime: "start_datetime",
       endDatetime: "end_datetime",
+      targetMode: "target_mode",
     });
   })
 );
