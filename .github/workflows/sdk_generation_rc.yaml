@@ -74,5 +74,6 @@ jobs:
       target: ${{ github.event.inputs.target }}
     secrets:
       github_access_token: ${{ secrets.GITHUB_TOKEN }}
+      pr_creation_pat: ${{ secrets.SYLLA_BOT_PR_TOKEN }}
       npm_token: ${{ secrets.NPM_TOKEN }}
       speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
