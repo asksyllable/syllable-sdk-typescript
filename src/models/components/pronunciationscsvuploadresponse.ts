@@ -9,7 +9,7 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
 /**
- * Placeholder response returned after accepting a pronunciations CSV upload.
+ * Metadata and row warnings for an accepted pronunciations CSV upload.
  */
 export type PronunciationsCsvUploadResponse = {
   revision: number;
@@ -17,6 +17,10 @@ export type PronunciationsCsvUploadResponse = {
   entries: number;
   uploadedAt?: Date | undefined;
   uploadedBy: string;
+  /**
+   * Non-blocking CSV row warnings.
+   */
+  warnings?: Array<string> | undefined;
 };
 
 /** @internal */
@@ -33,6 +37,7 @@ export const PronunciationsCsvUploadResponse$inboundSchema: z.ZodType<
       new Date(v)
     ).optional(),
     uploaded_by: z.string(),
+    warnings: z.array(z.string()).optional(),
   }).transform((v) => {
     return remap$(v, {
       "uploaded_at": "uploadedAt",
@@ -47,6 +52,7 @@ export type PronunciationsCsvUploadResponse$Outbound = {
   entries: number;
   uploaded_at?: string | undefined;
   uploaded_by: string;
+  warnings?: Array<string> | undefined;
 };
 
 /** @internal */
@@ -61,6 +67,7 @@ export const PronunciationsCsvUploadResponse$outboundSchema: z.ZodType<
     entries: z.number().int(),
     uploadedAt: z.date().transform(v => v.toISOString()).optional(),
     uploadedBy: z.string(),
+    warnings: z.array(z.string()).optional(),
   }).transform((v) => {
     return remap$(v, {
       uploadedAt: "uploaded_at",

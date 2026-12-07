@@ -1,6 +1,6 @@
 # PronunciationsCsvUploadResponse
 
-Placeholder response returned after accepting a pronunciations CSV upload.
+Metadata and row warnings for an accepted pronunciations CSV upload.
 
 ## Example Usage
 
@@ -24,3 +24,4 @@ let value: PronunciationsCsvUploadResponse = {
 | `entries`                                                                                     | *number*                                                                                      | :heavy_check_mark:                                                                            | N/A                                                                                           |
 | `uploadedAt`                                                                                  | [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) | :heavy_minus_sign:                                                                            | N/A                                                                                           |
 | `uploadedBy`                                                                                  | *string*                                                                                      | :heavy_check_mark:                                                                            | N/A                                                                                           |
+| `warnings`                                                                                    | *string*[]                                                                                    | :heavy_minus_sign:                                                                            | Non-blocking CSV row warnings.                                                                |
