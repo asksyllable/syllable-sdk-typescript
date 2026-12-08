@@ -212,6 +212,8 @@ export const AgentVoiceVarName = {
   WavenetMaleEsUSChirp3HDUmbriel: "wavenet:male/es-US-Chirp3-HD-Umbriel",
   WavenetMaleTHTHChirp3HDUmbriel: "wavenet:male/th-TH-Chirp3-HD-Umbriel",
   WavenetMaleViVNChirp3HDUmbriel: "wavenet:male/vi-VN-Chirp3-HD-Umbriel",
+  WavenetFemaleYueHKChirp3HDVindemiatrix:
+    "wavenet:female/yue-HK-Chirp3-HD-Vindemiatrix",
   WavenetFemaleEnUSChirp3HDVindemiatrix:
     "wavenet:female/en-US-Chirp3-HD-Vindemiatrix",
   WavenetFemaleGuINChirp3HDVindemiatrix:
@@ -230,6 +232,8 @@ export const AgentVoiceVarName = {
     "wavenet:female/cmn-CN-Chirp3-HD-Vindemiatrix",
   WavenetFemaleEsUSChirp3HDVindemiatrix:
     "wavenet:female/es-US-Chirp3-HD-Vindemiatrix",
+  WavenetFemaleSwKEChirp3HDVindemiatrix:
+    "wavenet:female/sw-KE-Chirp3-HD-Vindemiatrix",
   WavenetFemaleTHTHChirp3HDVindemiatrix:
     "wavenet:female/th-TH-Chirp3-HD-Vindemiatrix",
   WavenetFemaleViVNChirp3HDVindemiatrix:
