@@ -3,17 +3,17 @@ id: a9998797-242d-43f8-a716-12c3814c32c2
 management:
   docChecksum: 4c614f0fb81e22c23ada7d2b9a7bf56b
   docVersion: 0.0.3
-  speakeasyVersion: 1.814.2
-  generationVersion: 2.970.2
-  releaseVersion: 1.0.79-rc.7
-  configChecksum: f9bacffcc538cbd6e1172de091bd2ea0
+  speakeasyVersion: 1.814.3
+  generationVersion: 2.973.1
+  releaseVersion: 1.0.79-rc.8
+  configChecksum: c0662e15f2a5f541ae7e442f022d440d
   repoURL: https://github.com/asksyllable/syllable-sdk-typescript.git
   installationURL: https://github.com/asksyllable/syllable-sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 3e231e9b-31f8-43e8-b452-96728075b273
-  pristine_commit_hash: af8e555ee6232d370bcad8a97d983274887463b6
-  pristine_tree_hash: c0ff870bf4755a5dbc404e60fed75c0ac12f10e5
+  generation_id: 46aecc53-fbb6-4a68-b0d8-b0fb0fd0a4e1
+  pristine_commit_hash: 88f2586593bba44bc792e4331890693a7728b268
+  pristine_tree_hash: c53ffe6d785fc736553f7299baf124a2d0313d25
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -2974,12 +2974,12 @@ trackedFiles:
     pristine_git_object: 5dc0a5e4b31996a601a1741090be222f9bdfef55
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:8dd67b56edf801e3e227fbf4fd4b849e5d69fd77
-    pristine_git_object: ed098b8eac7b4f304f01edcf3ca4c3925d6fc6be
+    last_write_checksum: sha1:04fcb5a4683ff4f818b9b1a5006ed3de235250e6
+    pristine_git_object: 67ffdd262f270d25fc98a9aeb2060e54a0676892
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:da08e3ea539b9bf3b9de13994449bd7cefe107c6
-    pristine_git_object: e0c4b1b33bba6bec7c74eb57b19dba2cdc24a00b
+    last_write_checksum: sha1:45f22b18b27ffe2ec967ef5fcc48a0523fe4947b
+    pristine_git_object: 3b076076ffcfa054eb978908a4dec0885d15c6fd
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:62b92302e738951af03cf7805bc050745f4ad44c
@@ -3822,8 +3822,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:f9e30f6e3054e4248738a48511fbe6305dbb3d86
-    pristine_git_object: 2c632484f67c0e435644b95c0e91f6bb63a746f2
+    last_write_checksum: sha1:cfd2e8e0c890e7a10e21199ee0157dcd22a43cb3
+    pristine_git_object: e87d1b73129135f6e44d26a47955848044c916fd
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -3898,8 +3898,8 @@ trackedFiles:
     pristine_git_object: 0955a573c2ce989d63c737410ab8cc28706d9f74
   src/mcp-server/mcp-server.ts:
     id: aabbc4ab07c1
-    last_write_checksum: sha1:dd681e07136ec2b33b392859d9496a97163798d3
-    pristine_git_object: e23fd7300d0bb57f94defe54eaa93645fb28d87c
+    last_write_checksum: sha1:b4a7fd006b66878d3ae4eb27de3e3e6216dfdadc
+    pristine_git_object: ad89f506a752a8fd6ab93e88c5dc6d1da3e69cd3
   src/mcp-server/prompts.ts:
     id: 26f3d73cbf31
     last_write_checksum: sha1:c49f9f30688900b044232213b9da00931498aed0
@@ -3914,8 +3914,8 @@ trackedFiles:
     pristine_git_object: c25696d4c4f70e081fa5d87ad6891874c509a577
   src/mcp-server/server.ts:
     id: 2784dd48e82a
-    last_write_checksum: sha1:f9bb6de2da789840d5a846402c3faf083f68cf1d
-    pristine_git_object: 8197f7c2f44eba290fa658952f7f314090f43bf4
+    last_write_checksum: sha1:e902c88a67ca1b1e51f3dc63342d94c6b81d6065
+    pristine_git_object: 91cacd5d9a448da9896ccf2865c5adb45ab76845
   src/mcp-server/shared.ts:
     id: 074e80d4be1e
     last_write_checksum: sha1:c4c1d8169a3a283584b8f13ea1533e438fe6fd69
