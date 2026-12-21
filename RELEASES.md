@@ -8087,3 +8087,13 @@ Based on:
 - [typescript v1.0.79-rc.14] .
 ### Releases
 - [NPM v1.0.79-rc.14] https://www.npmjs.com/package/syllable-sdk/v/1.0.79-rc.14 - .
+
+## 2026-12-21 08:28:06
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [typescript v1.0.79-rc.15] .
+### Releases
+- [NPM v1.0.79-rc.15] https://www.npmjs.com/package/syllable-sdk/v/1.0.79-rc.15 - .
